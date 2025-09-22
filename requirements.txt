@@ -1,0 +1,10 @@
+langchain-ollama
+langgraph
+langchain-core
+requests
+aiohttp
+uncurl
+python-dotenv
+pytest
+jsonschema
+genson
